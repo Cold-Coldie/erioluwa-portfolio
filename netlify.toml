@@ -1,6 +1,8 @@
 [build]
-  command = "npm install --platform=linux --arch=x64 sharp@0.32.6 && npm run build"
-  environment = { SECRETS_SCAN_OMIT_PATHS = "public/uploads/erioluwa-resume.pdf" }
+  command = "npm run build"
+
+[build.environment]
+  SECRETS_SCAN_OMIT_PATHS = "public/uploads/erioluwa-resume.pdf"
 
 [functions]
   node_bundler = "esbuild"
