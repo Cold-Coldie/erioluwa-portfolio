@@ -208,7 +208,7 @@ const About = () => {
             className={styles.resume}
           >
             <Link href={"/uploads/erioluwa-resume.pdf"}>
-              My resume (PDF 58kb)
+              My resume (PDF 11kb)
             </Link>
           </motion.div>
         </div>

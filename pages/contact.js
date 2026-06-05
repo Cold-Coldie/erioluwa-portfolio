@@ -41,7 +41,7 @@ const Contact = () => {
 
   const copyText = () => {
     var textField = document.createElement("textarea");
-    textField.innerText = "ogedengbeoluwasemilogo@gmail.com";
+    textField.innerText = process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_ADDRESS;
     document.body.appendChild(textField);
     textField.select();
     document.execCommand("copy");
