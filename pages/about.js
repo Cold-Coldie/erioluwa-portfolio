@@ -163,30 +163,25 @@ const About = () => {
           <h2>About</h2>
 
           <p className={styles.firstParagraph}>
-            Hi, I am an experienced and highly skilled software developer with a
-            passion for crafting scalable softwares and providing efficient
-            solutions.
+            Hi, I'm Erioluwa, a Software Engineer who genuinely loves writing
+            code that solves real problems.
           </p>
           <p>
-            With my years of experience in the industry, I have honed my
-            experience in Frontend Development, delivering softwares that are
-            user-friendly and efficient accross diverse domains.
+            I pay close attention to detail. For me, a feature isn't done until
+            it works perfectly, not just functionally, but in the way it feels
+            to the person using it. That obsession with getting things right is
+            what drives me.
           </p>
           <p>
-            I don't like to define myself by the work l've done. I define myself
-            by the work I want to do. Skills can be taught, personality is
-            inherent. I prefer to keep learning, continue challenging myself,
-            and do interesting things that matter.
+            I thrive on new challenges. Whether it's migrating a large codebase,
+            introducing better engineering practices to a team, or picking up an
+            unfamiliar technology, I lean in rather than away. I believe the best
+            engineers are the ones who stay curious.
           </p>
           <p>
-            My commitment to excellence drives me to continuously explore
-            emerging technologies, staying at the forefront of the ever-evolving
-            software landscape.
-          </p>
-          <p>
-            Also, my abundant energy fuels me in the pursuit of many interests,
-            hobbies and areas of study. I'm a fast learner, and I'm able to pick
-            up new skills with ease.
+            What excites me most is building things that positively impact
+            people's lives, software that actually matters to the person on
+            the other end of the screen. That's the standard I hold my work to.
           </p>
 
           <p>Below are some of my favourite technologies.</p>
@@ -213,7 +208,7 @@ const About = () => {
             className={styles.resume}
           >
             <Link href={"/uploads/erioluwa-resume.pdf"}>
-              My resume (PDF 58kb)
+              My resume (PDF 11kb)
             </Link>
           </motion.div>
         </div>

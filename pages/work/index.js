@@ -65,7 +65,7 @@ const Index = () => {
           altText={"Movlix App"}
           projectTitle={"Movlix"}
           projectShortInfo={
-            "Movlix is a web application with inspirations gotten from Netflix. The user interface was built with Next JS and styled with Modular CSS. It features a password-less login functionality, this was made possible through Magic Auth."
+            "I wanted to deeply understand how authentication works in a real product, not just the theory. So I built Movlix: a Netflix-inspired streaming catalogue that ditches the traditional password entirely, using Magic Auth for a passwordless login experience. Built with Next.js and styled with Modular CSS, this project pushed me to think seriously about user experience, SSR patterns, and what it actually takes to ship something that feels production-ready."
           }
           demolink={"https://movllix.netlify.app/"}
           githubLink={"https://github.com/Cold-Coldie/movlix"}
@@ -81,7 +81,7 @@ const Index = () => {
           altText={"Gadget Connoisseur App"}
           projectTitle={"Gadget Connoisseur"}
           projectShortInfo={
-            "This particular web application displays a list of gadget stores in Lagos, Nigeria. You can also check for available gadget stores in your vicinity by clicking the \"View stores nearby\" button which will then use your device's location to fetch gadget stores around. You have the ability to Up Vote for any store of your choice and the rating of the store will increase on every user's device. Airtable is the database tool I use to store informations like the rating and other things about the store. This project was built with Next JS and it was styled using Modular CSS."
+            "This one started with a simple question: what if you could instantly find gadget stores near you, anywhere in Lagos? I built Gadget Connoisseur to answer that. It uses your device's location to surface nearby stores in real time via the Foursquare API, and even lets you upvote your favourite stores, with ratings that persist across all users through Airtable as the backend. Next.js, Modular CSS, React Context for state. A problem I actually wanted solved, turned into a project I'm genuinely proud of."
           }
           demolink={"https://gadget-connoisseur.netlify.app/"}
           githubLink={"https://github.com/Cold-Coldie/gadget-stores-around"}
@@ -97,7 +97,7 @@ const Index = () => {
           altText={"Tour App"}
           projectTitle={"Tour Display App"}
           projectShortInfo={
-            "This web application was built using React JS and Tailwind CSS for its user interface. It displays details like image, price and little information about the various tour locations available. It provides the ability for the user to filter out any tour they are not interested in and also read more about a particular tour."
+            "This was me getting serious with React. I wanted to build something that felt like a real product, not just a counter or a to-do list. The Tour Display App lets users browse travel destinations with images, prices, and descriptions, filter out the ones they're not interested in, and read more about the ones that catch their eye. Built with React JS and Tailwind CSS. Clean, functional, and exactly the kind of detail-oriented UI work I love doing."
           }
           demolink={"https://erioluwa-tour-app.netlify.app/"}
           githubLink={"https://github.com/Cold-Coldie/react-tour-app"}
@@ -113,7 +113,7 @@ const Index = () => {
           altText={"Country Info App"}
           projectTitle={"Country Info App"}
           projectShortInfo={
-            "This web application displays the basic information of any country searched. You also have the option of filtering the countries to be displayed by selecting the region you are interested in. This application gives the opportunity of toggling between light mode and dark mode based on the user's preference. It was built using React JS, Tailwind CSS and all the data was gotten from a random API found on the internet. I used Context API to manage the states shared between the application."
+            "I built this to get comfortable with external APIs, Context API, and state management across a real multi-view application. Pick any country, filter by region, read up on capitals, currencies, and populations, and toggle between light and dark mode based on your preference. React JS, Tailwind CSS, and a public REST countries API. What I liked most about this one was figuring out how to keep the state clean and predictable as the app grew."
           }
           demolink={"https://my-country-info.netlify.app/"}
           githubLink={"https://github.com/Cold-Coldie/country-info-app"}
@@ -129,7 +129,7 @@ const Index = () => {
           altText={"Quizster App"}
           projectTitle={"Quizster"}
           projectShortInfo={
-            "Quizster is a quiz web application I created as a personal project. The User Interface was built with React JS and the project was styled with Tailwind CSS. Users can select from any of the three subjects and three difficulty levels available. It has a score page that displays the rating of their performance in percentage."
+            "I built Quizster because I wanted to challenge myself with something interactive and dynamic, something where the user experience had to actually be good. Players pick a subject and difficulty level, work through the questions, and get a score with a percentage rating at the end. Built with React JS and Tailwind CSS, pulling questions from a third-party API in real time. It's fast, clean, and genuinely fun to use. Which, honestly, is the whole point."
           }
           demolink={"https://quizster-v1.netlify.app/"}
           githubLink={"https://github.com/Cold-Coldie/quizster-v1.0"}
@@ -147,29 +147,23 @@ const Index = () => {
           projectShortInfo={
             <span style={{ display: "grid" }}>
               <span>
-                This is where my tech journey started. This was my very first
-                project as a frontend developer. I can still feel the joy and
-                feeling of accomplishment I felt after hosting this project. I
-                had so many questions and uncertainty about if I could keep up
-                with the numerous technologies I had to learn in order to remain
-                relevant in the tech industry but I never let it overwhelm me. I
-                must say I'm glad with what I've been able to learn so far and
-                I'm super excited with the fact that I still have a lot to
-                learn.
+                This is where everything started. My very first project as a
+                developer, and I can still feel the rush I got when I finally
+                hosted it and it actually worked.
               </span>
               <br />
               <span>
-                As a student, calculating my CGPA after each semester is usually
-                confusing and likely prone to error. I decided to create a
-                basic, simple-page web application to calculate my CGPA. The web
-                application was created using HTML, CSS and vanilla Javascript.
-                The web application can be used by only Nigerian schools whose
-                maximum CGPA is 5.0.
+                I built it because I needed it. Calculating CGPA at the end of
+                every semester at Unilag was tedious and error-prone, so I sat
+                down and solved it with HTML, CSS, and vanilla JavaScript.
+                Simple, fast, and built for Nigerian schools on a 5.0 scale.
               </span>
               <br />
               <span>
-                The User Interface might not be the best but this project is
-                still a solid 10 in my book. ❤️
+                The UI is not going to win any awards. But this project taught
+                me what it feels like to identify a problem, build a solution,
+                and ship it to the world. That feeling never gets old, and it's
+                why I still do this. Solid 10 in my book. ❤️
               </span>
             </span>
           }

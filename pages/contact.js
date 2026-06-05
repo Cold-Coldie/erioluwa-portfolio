@@ -10,7 +10,7 @@ const Contact = () => {
   const [goHomeText, setGoHomeText] = useState("erioluwa.");
   const [copyToClipboard, setCopyToClipboard] = useState(false);
   const [screenWidth, setScreenWidth] = useState(
-    typeof window !== "undefined" ? window.innerWidth : ""
+    typeof window !== "undefined" ? window.innerWidth : "",
   );
   const [allowMouseOver, setAllowMouseOver] = useState(false);
 
@@ -41,7 +41,7 @@ const Contact = () => {
 
   const copyText = () => {
     var textField = document.createElement("textarea");
-    textField.innerText = "ogedengbeoluwasemilogo@gmail.com";
+    textField.innerText = process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_ADDRESS;
     document.body.appendChild(textField);
     textField.select();
     document.execCommand("copy");
@@ -51,13 +51,6 @@ const Contact = () => {
   };
 
   const sendEmail = async () => {
-    console.log(
-      nameRef.current.value,
-      emailRef.current.value,
-      subjectRef.current.value,
-      messageRef.current.value
-    );
-
     const data = {
       fullName: nameRef.current.value,
       email: emailRef.current.value,
@@ -128,13 +121,12 @@ const Contact = () => {
             <div className={styles.contactBody}>
               <section className={styles.column1}>
                 <div className={styles.column1Content}>
-                  I am seeking out opportunities to collaborate with companies /
-                  agencies / individuals, not just to work for them. I want to
-                  bring my creativity and experience to the table where we can
-                  work as a team to <strong>CREATE</strong> scalable products
-                  and <strong>SOLVE</strong> practical problems
+                  I'm not just looking for a job, I'm looking for a team to
+                  build with. I want to bring my energy, attention to detail,
+                  and love for solving real problems to a place where the work
+                  actually matters.
                   <p>
-                    <strong>Let's make something GREAT!</strong>
+                    <strong>Let's make something great.</strong>
                   </p>
                   <div className={styles.socials}>
                     <Link
@@ -154,24 +146,24 @@ const Contact = () => {
                       onMouseOver={
                         allowMouseOver
                           ? () => {
-                              setCopyToClipboard(true);
-                            }
+                            setCopyToClipboard(true);
+                          }
                           : undefined
                       }
                       onMouseLeave={
                         allowMouseOver
                           ? () => {
-                              setCopyToClipboard(false);
-                            }
+                            setCopyToClipboard(false);
+                          }
                           : undefined
                       }
                       onClick={
                         allowMouseOver
                           ? copyText
                           : () => {
-                              setCopyToClipboard((s) => !s);
-                              copyText();
-                            }
+                            setCopyToClipboard((s) => !s);
+                            copyText();
+                          }
                       }
                       className={styles.copyToClipboard}
                     >
