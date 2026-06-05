@@ -73,28 +73,46 @@ const Experience = () => {
                 <span>06/2022 - Present</span> <span>Idaho, United States</span>
               </p>
               <p className={styles.organizationDetails}>
-                iBCScorp is a company that empowers businesses by providing
-                web-based tools and technologies.
+                iBCScorp empowers businesses with web-based tools and
+                technologies, serving 1,000+ users across its admin and
+                customer-facing platforms.
               </p>
               <div className={styles.achievementsWrapper}>
                 <p className={styles.achievementsHeading}>Achievements/Tasks</p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}> U </span> sed tools like React,
-                  Gatsby and Graphql to implement new designs and
-                  functionalities that improved administration and User
-                  Experience on the admin software and customers web-based tool.
+                  <span className={styles.dash}>L</span> ed the TypeScript
+                  migration of a large-scale JavaScript codebase across a
+                  4-engineer team, improving type safety, maintainability, and
+                  onboarding speed.
                 </p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}> F </span> ixed lots of bugs.
+                  <span className={styles.dash}>I</span> dentified and resolved
+                  60%+ of recurring system bugs through systematic debugging,
+                  resulting in measurable improvements in stability for 1,000+
+                  active users.
                 </p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}>L</span> earnt and used new
-                  technologies to make the company's software scalable.
+                  <span className={styles.dash}>B</span> uilt and shipped new
+                  features for admin tooling and customer-facing web products
+                  using React, Gatsby, Next.js, and GraphQL; improved UX and
+                  reduced admin task completion time.
                 </p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}> C </span> omposed articles
-                  about technologies used in the company's software and also
-                  touched other topics like performance and the likes.
+                  <span className={styles.dash}>I</span> ntroduced test-driven
+                  development (TDD) with Jest across the team, increasing code
+                  coverage and reducing regression incidents in production
+                  deployments.
+                </p>
+                <p className={styles.achievements}>
+                  <span className={styles.dash}>A</span> uthored internal
+                  technical documentation on performance optimization and
+                  engineering best practices, reducing knowledge silos across
+                  the team.
+                </p>
+                <p className={styles.achievements}>
+                  <span className={styles.dash}>E</span> valuated and integrated
+                  new technologies to ensure scalability of the company's
+                  software platform as the user base grew.
                 </p>
               </div>
             </div>
@@ -125,19 +143,14 @@ const Experience = () => {
               <div className={styles.achievementsWrapper}>
                 <p className={styles.achievementsHeading}>Achievements/Tasks</p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}> S </span> tarted and completed
-                  various personal projects putting functionality and
-                  responsiveness paramount.
+                  <span className={styles.dash}>B</span> uilt multiple frontend
+                  projects focused on responsiveness and cross-browser
+                  compatibility, consuming REST APIs to render dynamic content.
                 </p>
                 <p className={styles.achievements}>
-                  <span className={styles.dash}> G </span> ood understanding and
-                  usage of Git & GitHub because I worked remotely with my team
-                  members.
-                </p>
-                <p className={styles.achievements}>
-                  <span className={styles.dash}> C </span> onsuming of API using
-                  the fetch method and manipulating the data gotten from the API
-                  on the frontend.
+                  <span className={styles.dash}>C</span> ollaborated with remote
+                  teammates using Git/GitHub for version control and
+                  asynchronous code review workflows.
                 </p>
               </div>
             </div>

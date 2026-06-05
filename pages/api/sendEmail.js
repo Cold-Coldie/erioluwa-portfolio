@@ -3,10 +3,12 @@ import nodeMailer from "nodemailer";
 export default async function sendEmail(req, res) {
   const transporter = nodeMailer.createTransport({
     host: "smtp.gmail.com",
-    port: 465,
-    secure: true,
+    port: 587,
+    secure: false, // false for STARTTLS
+    connectionTimeout: 10000,
+    greetingTimeout: 10000,
     auth: {
-      user: "ogedengbeoluwasemilogo@gmail.com",
+      user: process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_ADDRESS,
       pass: process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_PASSWORD,
     },
   });
@@ -14,8 +16,8 @@ export default async function sendEmail(req, res) {
   try {
     let response = "";
     response = await transporter.sendMail({
-      to: "ogedengbeoluwasemilogo@gmail.com",
-      from: "ogedengbeoluwasemilogo@gmail.com", // Use the email address or domain you verified above
+      to: process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_ADDRESS,
+      from: process.env.NEXT_PUBLIC_PORTFOLIO_GMAIL_ADDRESS, // Use the email address or domain you verified above
       subject: req.body.subject,
       text: `I am ${req.body.fullName}. The reason for contacting you is this: ${req.body.message}. This is my email right here: ${req.body.email}. I contacted you through your portfolio`,
     });
